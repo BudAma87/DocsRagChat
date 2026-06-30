@@ -1,0 +1,35 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+
+# Build output
+artifacts/
+[Dd]ebug/
+[Rr]elease/
+
+# Test results
+TestResults/
+*.trx
+coverage*.json
+coverage*.xml
+
+# Node / Next.js (web/, added in US-004)
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-error.log*
+
+# Environment & secrets
+.env
+.env.local
+*.env
+appsettings.*.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
